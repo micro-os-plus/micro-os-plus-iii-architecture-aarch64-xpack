@@ -1,5 +1,5 @@
 {
-  "name": "@micro-os-plus/micro-os-plus-iii-aarch64",
+  "name": "@micro-os-plus/micro-os-plus-iii-architecture-aarch64",
   "version": "0.1.0",
   "description": "A source code library with µOS++ AArch64 port",
   "main": "",
@@ -14,11 +14,11 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/micro-os-plus/micro-os-plus-iii-aarch64.git"
+    "url": "https://github.com/micro-os-plus/micro-os-plus-iii-architecture-aarch64-xpack.git"
   },
-  "homepage": "https://github.com/micro-os-plus/micro-os-plus-iii-aarch64",
+  "homepage": "https://github.com/micro-os-plus/micro-os-plus-iii-architecture-aarch64-xpack",
   "bugs": {
-    "url": "https://github.com/micro-os-plus/micro-os-plus-iii-aarch64/issues"
+    "url": "https://github.com/micro-os-plus/micro-os-plus-iii-architecture-aarch64-xpack/issues"
   },
   "keywords": [
     "xpack",
